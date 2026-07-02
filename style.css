@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    overflow-x: hidden;
+    height: 200vh;
+    background: #111;
+}
+#canv {
+    display: block;
+    position: fixed;
+    top: -10%;
+    left: -10%;
+    filter: saturate(1.5) contrast(1.2) blur(0rem);
+}
